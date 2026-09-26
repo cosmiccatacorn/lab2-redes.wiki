@@ -12,9 +12,9 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
   * En Routers: show ip interface brief
 
 ### Evidencias:
-<img width="763" height="652" alt="image" src="https://github.com/user-attachments/assets/289892b7-a62c-4998-bedf-8ba227c25b0f" />
-<img width="722" height="652" alt="image" src="https://github.com/user-attachments/assets/cab36e23-bb3f-46ef-86db-ebc42a6a7f14" />
-<img width="722" height="652" alt="image" src="https://github.com/user-attachments/assets/5a13ad04-7ffe-4c20-9087-35f98172be2e" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/289892b7-a62c-4998-bedf-8ba227c25b0f" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/cab36e23-bb3f-46ef-86db-ebc42a6a7f14" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/5a13ad04-7ffe-4c20-9087-35f98172be2e" />
 
 ---
 
