@@ -1,6 +1,17 @@
 ## 6. Conclusiones y Recomendaciones
 
-A partir del diseño, implementación y resolución de problemas de la topología de red SOHO propuesta, el equipo consolidó aprendizajes fundamentales sobre arquitectura de redes, operación de protocolos y metodologías de diagnóstico.
-
 ### Conclusiones y Aprendizajes Clave
+
+* **Diagnóstico estructurado por capas (Modelo OSI):** El equipo interiorizó que la resolución de problemas en redes complejas exige un método sistemático. Al aislar las fallas, se comprendió claramente la frontera entre problemas de Capa 2 (puertos de acceso, enlaces troncales, interfaces virtuales) y problemas de Capa 3 (falta de enrutamiento de retorno, asignación de enrutamiento dinámico EIGRP y conflictos de direcciones).
+* **Dinámica del tráfico nativo en arquitecturas Router-on-a-Stick:** Uno de los aprendizajes más profundos fue comprender cómo el hardware procesa el tráfico sin etiqueta. Se evidenció empíricamente que mantener una dirección IP en una interfaz física principal tiene precedencia sobre las subinterfaces lógicas. Esto causó el secuestro del tráfico de la VLAN nativa (VLAN 99) e incomunicó por completo la administración de los switches, demostrando la importancia de ejecutar **no ip address** en los enlaces físicos troncales de los enrutadores.
+* **Interdependencia de los servicios de red:** Se comprobó que protocolos vitales no funcionan de manera aislada en redes segmentadas. Para que el servidor DHCP centralizado (172.17.8.3) pudiera asignar direcciones dinámicas a redes distantes como la VLAN 35 y 80, fue mandatorio comprender y aplicar el concepto de retransmisión de broadcast mediante el uso de **ip helper-address**.
+* **Impacto crítico de los conflictos de direccionamiento IP:** La práctica demostró cómo un error al seguir la tabla de direccionamiento, como asignar la IP de la puerta de enlace del router (172.17.0.1) a un switch cercano, genera colisiones y secuestros de tráfico. Esto rompió las sesiones Telnet hacia el enrutador principal, reafirmando que las IPs de Gateway deben ser únicas e irrepetibles en su segmento.
+* **Conectividad global mediante EIGRP:** Se aprendió que configurar redes locales funcionales no es suficiente para salir a Internet. Fue clave comprender que sin un protocolo de enrutamiento dinámico operando entre las redes privadas y públicas, los dispositivos SOHO jamás podrían alcanzar los servidores de la zona DMZ.
+
+### Recomendaciones para el Diseño y Mantenimiento
+
+* **Auditoría estricta contra la tabla de enrutamiento:** Se aconseja respetar rigurosamente la tabla de subneteo y direccionamiento generada en el diseño estructurado. Validar qué IP corresponde a qué interfaz lógica antes de realizar las configuraciones evita tiempos prolongados de inactividad por conflictos de red.
+* **Implementación obligatoria del Default Gateway en Capa 2:** Para garantizar que una red sea administrable de forma remota, se recomienda estandarizar el uso del comando **ip default-gateway** en todos los switches. Un switch sin puerta de enlace jamás sabrá cómo devolver un paquete (como un ping o un acceso Telnet) a un dispositivo ubicado en una VLAN diferente.
+* **Uso constante de comandos de verificación:** Se recomienda a los administradores basar sus diagnósticos en la lectura directa de las tablas de los equipos. El dominio de comandos como **show ip interface brief** y **show interfaces trunk** es indispensable para verificar el estado real de los enlaces antes de asumir que existe un fallo general en la red.
+* **Aseguramiento de la persistencia de datos:** Se hace imperativo adoptar la práctica de ejecutar el comando **write memory** cada vez que se valide el funcionamiento exitoso de un servicio (como DHCP, NAT o Telnet). Esto garantiza que la solución a los retos técnicos no se borre tras un reinicio del simulador o del equipo físico.
 
