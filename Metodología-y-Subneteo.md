@@ -17,5 +17,9 @@ Tomando como base el bloque de red **172.16.1.0/16** correspondiente al Equipo 1
 ### Tabla de Subneteo
 <img width="610" height="406" alt="ads" src="https://github.com/user-attachments/assets/69befcc5-d7d7-40a8-8ac5-f9e014ee4383" />
 
+## 3. Tabla de Direccionamiento de Nodos (Dispositivos)
+<img width="706" height="805" alt="1" src="https://github.com/user-attachments/assets/5afa6478-eda3-4734-9288-504a6eb12a04" />
+<img width="688" height="805" alt="image" src="https://github.com/user-attachments/assets/42f98e59-0002-4f9b-8250-d64650d1c069" />
+
 
 ---
