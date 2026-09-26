@@ -20,36 +20,36 @@ Tomando como base el bloque de red **172.16.1.0/16** correspondiente al Equipo 1
 ## 3. Tabla de Direccionamiento de Nodos (Dispositivos)
 | Dispositivo | Interfaz | Dirección IP | Máscara de subred | Default gateway | Método de asignación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **R_SOHO** | Fa0/0.35 | 172.17.0.1 | 255.255.252.0 | N/A | Estática[cite: 2] |
-| **R_SOHO** | Fa0/0.80 | 172.17.4.1 | 255.255.252.0 | N/A | Estática[cite: 2] |
-| **R_SOHO** | Fa0/0.40 | 172.17.8.1 | 255.255.255.0 | N/A | Estática[cite: 2] |
-| **R_SOHO** | Fa0/0.99 | 172.17.9.1 | 255.255.255.0 | N/A | Estática[cite: 2] |
-| **R_SOHO** | Serial0/0/0 | 201.250.1.1 | 255.255.255.252 | N/A | Estática[cite: 2] |
-| **SW1_Intranet** | VLAN 99 | 172.17.9.2 | 255.255.255.0 | 172.17.9.1 | Estática[cite: 2] |
-| **WLC1** | Management | 172.17.9.5 | 255.255.255.0 | 172.17.9.1 | Estática[cite: 2] |
-| **SW2_Intranet** | VLAN 99 | 172.17.9.3 | 255.255.255.0 | 172.17.9.1 | Estática[cite: 2] |
-| **LAP1** | Ethernet0 | 172.17.9.10 | 255.255.255.0 | 172.17.9.1 | DHCP[cite: 2] |
-| **Printer0** | NIC | 172.17.8.2 | 255.255.255.0 | 172.17.8.1 | Estática[cite: 2] |
-| **PC1** | NIC | DHCP | 255.255.252.0 | 172.17.0.1 | DHCP vlan35[cite: 2] |
-| **PC2** | NIC | DHCP | 255.255.255.0 | 172.17.4.1 | DHCP vlan80[cite: 2] |
-| **SW3_Intranet** | VLAN 99 | 172.17.9.4 | 255.255.255.0 | 172.17.9.1 | Estática[cite: 2] |
-| **DHCP Server** | NIC | 172.17.8.3 | 255.255.255.0 | 172.17.8.1 | Estática[cite: 2] |
-| **Printer 1** | NIC | 172.17.8.4 | 255.255.255.0 | 172.17.8.1 | Estática[cite: 2] |
-| **PC3** | NIC | DHCP | 255.255.252.0 | 172.17.0.1 | DHCP vlan35[cite: 2] |
-| **PC4** | NIC | DHCP | 255.255.255.0 | 172.17.4.1 | DHCP vlan80[cite: 2] |
-| **Tablet** | NIC | DHCP | /22 | 172.17.4.1 | DHCP vlan80[cite: 2] |
-| **Smartphone0** | NIC | DHCP | /22 | 172.17.0.1 | DHCP vlan35[cite: 2] |
-| **Laptop0** | NIC | DHCP | /24 | 172.17.8.1 | DHCP vlan40[cite: 2] |
-| **ISP_BOG** | Serial0/0/0 | 97.110.81.1 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_BOG** | Serial0/0/1 | 97.110.81.5 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_BOG** | Serial0/1/0 | 201.250.1.2 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_NET** | Serial0/0/0 | 97.110.81.2 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_NET** | Serial0/0/1 | 97.110.81.9 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_TX** | Serial0/0/0 | 97.110.81.6 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_TX** | Serial0/0/1 | 97.110.81.10 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **ISP_TX** | Serial0/1/0 | 203.0.114.17 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **R_servers** | Fa0/0 | 203.0.114.1 | 255.255.255.240 | NA | Estática[cite: 2] |
-| **R_servers** | Serial0/0/0 | 203.0.114.18 | 255.255.255.252 | NA | Estática[cite: 2] |
-| **Web server** | NIC | 203.0.114.2 | 255.255.255.240 | 203.0.114.1 | Estática[cite: 2] |
-| **DNS Server** | NIC | 203.0.114.3 | 255.255.255.240 | 203.0.114.1 | Estática[cite: 2] |
-| **SW_DMZ** | Gi0/1 | 203.0.114.4 | 255.255.255.240 | 203.0.114.1 | Estática[cite: 2] |
+| **R_SOHO** | Fa0/0.35 | 172.17.0.1 | 255.255.252.0 | N/A | Estática |
+| **R_SOHO** | Fa0/0.80 | 172.17.4.1 | 255.255.252.0 | N/A | Estática |
+| **R_SOHO** | Fa0/0.40 | 172.17.8.1 | 255.255.255.0 | N/A | Estática |
+| **R_SOHO** | Fa0/0.99 | 172.17.9.1 | 255.255.255.0 | N/A | Estática |
+| **R_SOHO** | Serial0/0/0 | 201.250.1.1 | 255.255.255.252 | N/A | Estática |
+| **SW1_Intranet** | VLAN 99 | 172.17.9.2 | 255.255.255.0 | 172.17.9.1 | Estática |
+| **WLC1** | Management | 172.17.9.5 | 255.255.255.0 | 172.17.9.1 | Estática |
+| **SW2_Intranet** | VLAN 99 | 172.17.9.3 | 255.255.255.0 | 172.17.9.1 | Estática |
+| **LAP1** | Ethernet0 | 172.17.9.10 | 255.255.255.0 | 172.17.9.1 | DHCP |
+| **Printer0** | NIC | 172.17.8.2 | 255.255.255.0 | 172.17.8.1 | Estática |
+| **PC1** | NIC | DHCP | 255.255.252.0 | 172.17.0.1 | DHCP vlan35 |
+| **PC2** | NIC | DHCP | 255.255.255.0 | 172.17.4.1 | DHCP vlan80 |
+| **SW3_Intranet** | VLAN 99 | 172.17.9.4 | 255.255.255.0 | 172.17.9.1 | Estática |
+| **DHCP Server** | NIC | 172.17.8.3 | 255.255.255.0 | 172.17.8.1 | Estática |
+| **Printer 1** | NIC | 172.17.8.4 | 255.255.255.0 | 172.17.8.1 | Estática |
+| **PC3** | NIC | DHCP | 255.255.252.0 | 172.17.0.1 | DHCP vlan35 |
+| **PC4** | NIC | DHCP | 255.255.255.0 | 172.17.4.1 | DHCP vlan80 |
+| **Tablet** | NIC | DHCP | /22 | 172.17.4.1 | DHCP vlan80 |
+| **Smartphone0** | NIC | DHCP | /22 | 172.17.0.1 | DHCP vlan35 |
+| **Laptop0** | NIC | DHCP | /24 | 172.17.8.1 | DHCP vlan40 |
+| **ISP_BOG** | Serial0/0/0 | 97.110.81.1 | 255.255.255.252 | NA | Estática |
+| **ISP_BOG** | Serial0/0/1 | 97.110.81.5 | 255.255.255.252 | NA | Estática |
+| **ISP_BOG** | Serial0/1/0 | 201.250.1.2 | 255.255.255.252 | NA | Estática |
+| **ISP_NET** | Serial0/0/0 | 97.110.81.2 | 255.255.255.252 | NA | Estática |
+| **ISP_NET** | Serial0/0/1 | 97.110.81.9 | 255.255.255.252 | NA | Estática |
+| **ISP_TX** | Serial0/0/0 | 97.110.81.6 | 255.255.255.252 | NA | Estática |
+| **ISP_TX** | Serial0/0/1 | 97.110.81.10 | 255.255.255.252 | NA | Estática |
+| **ISP_TX** | Serial0/1/0 | 203.0.114.17 | 255.255.255.252 | NA | Estática |
+| **R_servers** | Fa0/0 | 203.0.114.1 | 255.255.255.240 | NA | Estática |
+| **R_servers** | Serial0/0/0 | 203.0.114.18 | 255.255.255.252 | NA | Estática |
+| **Web server** | NIC | 203.0.114.2 | 255.255.255.240 | 203.0.114.1 | Estática |
+| **DNS Server** | NIC | 203.0.114.3 | 255.255.255.240 | 203.0.114.1 | Estática |
+| **SW_DMZ** | Gi0/1 | 203.0.114.4 | 255.255.255.240 | 203.0.114.1 | Estática |
