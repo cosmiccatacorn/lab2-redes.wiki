@@ -6,3 +6,5 @@ A continuación, se listan los manuales técnicos, documentación oficial y herr
 * **Cisco Systems.** (2023). *Cisco Packet Tracer* (Versión 8.2.2) [Software de simulación]. Recuperado de https://www.netacad.com
 * **Documentación del curso.** (2026). *Guía de Laboratorio No. 2: Redes SOHO KCC*. Universidad de La Sabana. 
 * **Cisco Systems.** (2024). *Configuring Network Address Translation: Getting Started*. Recuperado de la documentación oficial de soporte de Cisco.
+* https://itexamanswers.net/cisco-ios-command-list-router-switch-configuration-commands.html
+* https://www.youtube.com/watch?v=0dfm9ws9DXI
