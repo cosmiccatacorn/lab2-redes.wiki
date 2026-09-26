@@ -28,11 +28,3 @@ La topología integra conmutación multicapa, enrutamiento de borde, control de 
 
 ---
 
-## Navegación de la Wiki
-Para explorar el contenido detallado de esta documentación, utilice las siguientes secciones:
-
-1. **[Metodología y Diseño de Red](#)**
-2. **[Configuración y Procedimiento](#)**
-3. **[Resultados y Análisis](#)**
-4. **[Retos y Conclusiones](#)**
-5. **[Declaración de Uso de IA](#)**
