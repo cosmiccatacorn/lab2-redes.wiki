@@ -1,5 +1,5 @@
 ### Navegación
-* [Laboratorio No. 2 Redes SOHO KCC](Laboratorio-No.-2-Redes-SOHO-KCC)
+* [Introducción](Introduccion)
 * [Metodología y Subneteo](Metodologia-y-Subneteo)
 * [Configuración y Verificación por Puntos](Configuracion-y-Verificacion-por-Puntos)
 * [Resultados y Análisis de Tráfico](Resultados-y-Analisis-de-Trafico)
