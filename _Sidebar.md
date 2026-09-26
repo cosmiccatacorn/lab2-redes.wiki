@@ -1,5 +1,5 @@
 ### Navegación
-* [Inicio (Home)](Home)
+* [Laboratorio No. 2: Redes SOHO KCC]
 * [Metodología y Subneteo](Metodologia)
 * [Procedimiento y Configuración](Procedimiento)
 * [Resultados y Análisis](Resultados)
