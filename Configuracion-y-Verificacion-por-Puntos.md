@@ -23,9 +23,9 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
 * **Comandos utilizados:** ping IP_destino, show ip route
 
 ### Evidencias:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e9f0d41-c8c8-44a3-8de2-c6d1a4079994" />
-<img width="722" height="652" alt="image" src="https://github.com/user-attachments/assets/8cd14a6c-176b-4e0a-88d3-f1f2cf31debe" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bec787a1-9f7e-4c22-90b7-3f95fce69f4c" />
+<img width="1920" height="800" alt="image" src="https://github.com/user-attachments/assets/2e9f0d41-c8c8-44a3-8de2-c6d1a4079994" />
+<img width="722" height="800" alt="image" src="https://github.com/user-attachments/assets/8cd14a6c-176b-4e0a-88d3-f1f2cf31debe" />
+<img width="1920" height="800" alt="image" src="https://github.com/user-attachments/assets/bec787a1-9f7e-4c22-90b7-3f95fce69f4c" />
 * (Inserta aquí la captura aplicando la regla NAT global y las rutas de retorno corregidas)
 <img width="677" height="662" alt="image" src="https://github.com/user-attachments/assets/95222509-c476-4156-9937-bd73f11246ee" />
 <img width="722" height="906" alt="image" src="https://github.com/user-attachments/assets/9e139c08-37f2-48fa-95a2-e0cb0ab0b633" />
