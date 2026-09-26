@@ -26,10 +26,7 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e9f0d41-c8c8-44a3-8de2-c6d1a4079994" />
 <img width="722" height="652" alt="image" src="https://github.com/user-attachments/assets/8cd14a6c-176b-4e0a-88d3-f1f2cf31debe" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bec787a1-9f7e-4c22-90b7-3f95fce69f4c" />
-<img width="677" height="662" alt="image" src="https://github.com/user-attachments/assets/95222509-c476-4156-9937-bd73f11246ee" />
-<img width="722" height="906" alt="image" src="https://github.com/user-attachments/assets/9e139c08-37f2-48fa-95a2-e0cb0ab0b633" />
-<img width="722" height="646" alt="image" src="https://github.com/user-attachments/assets/f04f26a1-5ab4-4229-8ad7-2ce14c7cb5d0" />
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dcc27069-8e97-422b-bd07-1ac767f43777" />
 ---
 
 ## Verificación del Protocolo STP
