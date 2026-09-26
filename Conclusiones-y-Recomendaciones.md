@@ -1,0 +1,16 @@
+## 6. Conclusiones y Recomendaciones
+
+A partir del diseño, implementación y resolución de problemas de la topología de red SOHO propuesta, el equipo consolidó aprendizajes fundamentales sobre arquitectura de redes, operación de protocolos y metodologías de diagnóstico.
+
+### Conclusiones y Aprendizajes Clave
+
+* **Aislamiento y diagnóstico por capas:** Se evidenció que la resolución efectiva de problemas requiere un enfoque sistemático que aborde la red capa por capa. Al solucionar el fallo de conectividad hacia los switches, el equipo comprobó que los enlaces troncales y la asignación de VLANs (Capa 2) estaban perfectos, lo cual permitió focalizar el problema en la ausencia del enrutamiento de retorno y los conflictos de subinterfaces (Capa 3). Herramientas como **show interfaces trunk** y **show ip route** resultaron indispensables para aislar estas fallas.
+* **El impacto crítico de la jerarquía en la interfaz del enrutador:** Un aprendizaje técnico de alto valor fue comprender el comportamiento del tráfico nativo (sin etiqueta) en los esquemas Router-on-a-Stick. Se comprobó empíricamente que asignar una dirección IP (203.0.114.18) a la interfaz física principal (Fa0/0) fuerza al enrutador a secuestrar el tráfico sin etiqueta, bloqueando la subinterfaz de la VLAN nativa (Fa0/0.99) y destruyendo las comunicaciones de administración local.
+* **La interdependencia de los servicios de red:** Se comprendió la relación simbiótica entre DHCP, NAT y el enrutamiento. La centralización del servidor DHCP (172.17.8.3) requirió obligatoriamente el uso del comando **ip helper-address** para cruzar las barreras de las subredes. Simultáneamente, para que ese tráfico dinámico pudiera alcanzar la internet pública (DMZ), fue mandatoria una aplicación exhaustiva y delimitada de la traducción NAT (inside/outside).
+* **El rol del protocolo Spanning Tree (STP):** La identificación de un enlace bloqueado entre el SW1 y el SW3 permitió al equipo verificar en tiempo real cómo el protocolo STP protege la infraestructura contra tormentas de difusión al detectar redundancias físicas, confirmando que no todas las interfaces inactivas representan un error de configuración.
+
+### Recomendaciones para Futuras Implementaciones
+
+* **Auditorías de direccionamiento previo a la configuración:** Se recomienda establecer un proceso de verificación estricta contra la tabla de subneteo antes de aplicar comandos. Errores como el duplicado de la IP de la puerta de enlace en las interfaces lógicas de los switches causan conflictos ARP y secuestros de sesión difíciles de detectar sin análisis minucioso.
+* **Estandarización de seguridad en puertos administrativos:** Se aconseja unificar las configuraciones VTY (password y login) desde el inicio del despliegue en todos los equipos de la capa de distribución y acceso. La falta de estos comandos genera rechazos silenciosos que pueden ser malinterpretados como problemas de enrutamiento o filtrado.
+* **Guardado constante de configuraciones:** Durante las sesiones de troubleshooting, se identificaron casos donde comandos críticos como el **ip default-gateway** dejaron de surtir efecto tras reinicios del equipo. Se recomienda incorporar la rutina de ejecutar **write memory** tras cada cambio estructural validado para asegurar la persistencia en la memoria NVRAM.
