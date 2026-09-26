@@ -1,4 +1,4 @@
-# 🗺️ Metodología y Diseño de Red (Subneteo)
+# Metodología y Diseño de Red (Subneteo)
 
 ## 1. Metodología 
 Para el desarrollo de este laboratorio, el equipo implementó la siguiente metodología de trabajo:
