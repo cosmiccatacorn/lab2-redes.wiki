@@ -15,7 +15,18 @@ Tomando como base el bloque de red **172.16.1.0/16** correspondiente al Equipo 1
 * **VLAN 99 (Native):** Segmento de control y gestión Máscara /24 (255.255.255.0).
 
 ### Tabla de Subneteo
-<img width="610" height="406" alt="ads" src="https://github.com/user-attachments/assets/69befcc5-d7d7-40a8-8ac5-f9e014ee4383" />
+| Descripción | Nro de hosts | Dirección de Red/CIDR | Primera dirección usable de host | Broadcast IP |
+| :--- | :---: | :--- | :--- | :--- |
+| **Subred Servidores** | 10 | 203.0.114.0/28 | 203.0.114.1 | 203.0.114.15 |
+| **Subred 1 Internet** | 2 | 97.110.81.0/30 | 97.110.81.1 | 97.110.81.3 |
+| **Subred 2 Internet** | 2 | 97.110.81.4/30 | 97.110.81.5 | 97.110.81.7 |
+| **Subred 3 Internet** | 2 | 97.110.81.8/30 | 97.110.81.9 | 97.110.81.11 |
+| **VLAN 40** | 254 | 172.17.8.0/24 | 172.17.8.1 | 172.17.8.255 |
+| **VLAN 99** | 254 | 172.17.9.0/24 | 172.17.9.1 | 172.17.9.255 |
+| **VLAN 35** | 1022 | 172.17.0.0/22 | 172.17.0.1 | 172.17.3.255 |
+| **VLAN 80** | 1022 | 172.17.4.0/22 | 172.17.4.1 | 172.17.7.255 |
+| **Enlace SOHO-ISP** | 2 | 201.250.1.0/30 | 201.250.1.1 | 201.250.1.3 |
+| **Enlace Servers - ISP** | 2 | 203.0.114.16/30 | 203.0.114.17 | 203.0.114.19 |
 
 ## 3. Tabla de Direccionamiento de Nodos (Dispositivos)
 | Dispositivo | Interfaz | Dirección IP | Máscara de subred | Default gateway | Método de asignación |
