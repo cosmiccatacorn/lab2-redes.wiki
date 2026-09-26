@@ -23,10 +23,10 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
 * **Comandos utilizados:** ping IP_destino, show ip route
 
 ### Evidencias:
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/2e9f0d41-c8c8-44a3-8de2-c6d1a4079994" />
+<img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/2e9f0d41-c8c8-44a3-8de2-c6d1a4079994" />
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/8cd14a6c-176b-4e0a-88d3-f1f2cf31debe" />
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/bec787a1-9f7e-4c22-90b7-3f95fce69f4c" />
-<img width="120" height="600" alt="image" src="https://github.com/user-attachments/assets/dcc27069-8e97-422b-bd07-1ac767f43777" />
+<img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/bec787a1-9f7e-4c22-90b7-3f95fce69f4c" />
+<img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/dcc27069-8e97-422b-bd07-1ac767f43777" />
 ---
 
 ## Verificación del Protocolo STP
