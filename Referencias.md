@@ -1,0 +1,8 @@
+## 8. Referencias
+
+A continuación, se listan los manuales técnicos, documentación oficial y herramientas utilizadas para el diseño, configuración y diagnóstico de la topología de red SOHO:
+
+* **Cisco Networking Academy.** (2023). *Switching, Routing, and Wireless Essentials*. Cisco Systems. Recuperado de la plataforma NetAcad.
+* **Cisco Systems.** (2023). *Cisco Packet Tracer* (Versión 8.2.2) [Software de simulación]. Recuperado de https://www.netacad.com
+* **Documentación del curso.** (2026). *Guía de Laboratorio No. 2: Redes SOHO KCC*. Universidad de La Sabana. 
+* **Cisco Systems.** (2024). *Configuring Network Address Translation: Getting Started*. Recuperado de la documentación oficial de soporte de Cisco.
