@@ -6,3 +6,4 @@
 * [Retos Presentados y Soluciones](Retos-Presentados-y-Soluciones)
 * [Conclusiones y Recomendaciones](Conclusiones-y-Recomendaciones)
 * [Declaración de Uso de IA](Declaracion-de-Uso-de-Inteligencia-Artificial)
+* [Referencias](Referencias)
