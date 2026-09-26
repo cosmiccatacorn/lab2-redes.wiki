@@ -34,7 +34,7 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
 * **Comando utilizado:** show spanning-tree
 
 ### Evidencias:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/973b9ee4-db16-498a-a851-91ed933ab65d" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/973b9ee4-db16-498a-a851-91ed933ab65d" />
 
 ---
 
@@ -43,7 +43,7 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
 * **Comando utilizado:** telnet IP_del_dispositivo
 
 ### Evidencias:
-<img width="722" height="722" alt="image" src="https://github.com/user-attachments/assets/696b78eb-5ecc-4beb-8338-2a143ba0f140" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/696b78eb-5ecc-4beb-8338-2a143ba0f140" />
 
 ---
 
@@ -52,5 +52,5 @@ En esta sección se documenta el proceso de configuración y las respectivas evi
 * **Comandos utilizados:** nslookup dominio, pruebas de navegación HTTP.
 
 ### Evidencias:
-<img width="722" height="722" alt="image" src="https://github.com/user-attachments/assets/d3936c7f-23b6-4f2e-94a5-d760f93dadf0" />
-<img width="722" height="722" alt="image" src="https://github.com/user-attachments/assets/a82ef15c-c290-4ae6-8bc5-a0d96dc1fa8f" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/d3936c7f-23b6-4f2e-94a5-d760f93dadf0" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/a82ef15c-c290-4ae6-8bc5-a0d96dc1fa8f" />
